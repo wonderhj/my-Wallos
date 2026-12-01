@@ -1,5 +1,7 @@
 <?php
 
+require_once __DIR__ . '/settimezone.php';
+
 $databaseFile = 'db/wallos.db';
 
 $db = new SQLite3($databaseFile);
